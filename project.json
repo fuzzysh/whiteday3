@@ -1,8 +1,8 @@
 {
   "build_update": false,
   "packages": [
-    "mac",
     "linux",
+    "mac",
     "win"
   ],
   "add_from": true,
