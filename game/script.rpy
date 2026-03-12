@@ -120,7 +120,7 @@ label alone:
         stop music fadeout 6.0
         hide doctor 
         with fade
-        play music 'normalized/lose-sight-of.mkv' fadein 2.0
+        play music 'normalized/lose-sight-of-q.mkv' fadein 2.0
         "Later that night..."
         k "My head is pounding..."
         k "And... I'm so hungry..."
@@ -164,7 +164,7 @@ label together:
         stop music fadeout 6.0
         scene outside with fade
         show nervous
-        play music 'normalized/unexplored-land.mkv' fadein 1.0
+        play music 'normalized/unexplored-land-q.mkv' fadein 1.0
         k "The shelter's no good. There's no way they'd let you in..."
         k "So that means we're going to have to get by on our own."
         k "It'll be fine as long as we're together, right?"
@@ -251,7 +251,7 @@ label good_end:
         with vpunch
         "Slice!"
         scene black with fade
-        play music 'normalized/seaside-dreamer.mkv'
+        play music 'normalized/seaside-dreamer-q.mkv'
         k "Bi Biru Biru Biru Bi Biru Bi!"
         k "Oops! I bit my tongue!"
         k "Pi Piru Piru Piru Pi Piru Pi!"
