@@ -196,6 +196,32 @@ label together:
         hide nervous 
         show kind
         k "Right! Now, let's take a look at that map!"
+        hide kind
+        show zombie
+        z "Grrrrr"
+        k "You again..."
+        k "This is all your fault!"
+        k "Unforgiveable!"
+        play sound 'slash.mp3'
+        with vpunch
+        k "Unforgiveable!"
+        play sound 'slash.mp3'
+        with vpunch
+        k "Unforgiveable!"
+        play sound 'slash.mp3'
+        with vpunch
+        k "Unforgiveable!"
+        play sound 'slash.mp3'
+        with vpunch
+        k "Unforgiveable!"
+        play sound 'slash.mp3'
+        with vpunch
+        hide zombie
+        k "Haa... Haa..."
+        show kind
+        k "Are you okay, Seeder?"
+        k "C'mon, let's get going."
+        hide kind
         "They carried on, but with limited supplies and no access to medical attention"
         "It was only a matter of time until Seeder changed"
         "And when that time came, so did KK"
