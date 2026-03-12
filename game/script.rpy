@@ -39,7 +39,7 @@ label start:
         "Anyone who came in contact with a contaminated individual was forced into quarantine."
         "And the contaminated indivuals were laid to rest."
         "Refusing to obey government orders, many kept their contamination secret in order to live with their loved ones."
-        "Many governemnt workers were lax on safety and became contaminated themselves."
+        "Many government workers were lax on safety and became contaminated themselves."
         "And many simply wanted to watch the world burn, and purposefully spread their contamination."
         "Eventually, we reached a tipping point."
         "One which we could never return from..."
