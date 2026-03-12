@@ -13,7 +13,7 @@ default persistent.ending_2 = False
 # The game starts here.
 
 label start:
-        play music 'normalized/swaying-ocean-in-the-dark-night.mkv' fadeout 1.0
+        play music 'normalized/swaying-ocean-in-the-dark-night.mkv'
         scene neighbourhood
         show nervous
         k "Seeder!"
